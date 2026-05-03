@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ComboBox>
+  <ComboBox category="cooking">
+    <ID lang="en">H001</ID>
+
+    <Firstname>Ali</Firstname>
+    <lastname>Hamed</lastname>
+    <encounterdata>1/08/2025</encounterdata>
+    <doctorid>AH02</doctorid>
+    <fee>500</fee>
+  </ComboBox>
+  <ComboBox>
+    <ComboBox category="cooking">
+      <ID lang="en">A007</ID>
+      <Firstname>Hala</Firstname>
+      <lastname>Hussain</lastname>
+      <encounterdata>02/06/2025</encounterdata>
+      <doctorid>MN01</doctorid>
+      <fee>300</fee>
+    </ComboBox>
+  
+
+ 
+  
